@@ -6,3 +6,4 @@ In addition, if time allows, we will allow the user to add a tag to refine the r
 
 The User Interface for application will be similar to the following mock up.
 
+![Mock-up](https://raw.githubusercontent.com/akailany/Project-1-Web-Systems/main/Mock-up.png)
