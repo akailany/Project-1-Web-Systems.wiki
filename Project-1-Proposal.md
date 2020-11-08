@@ -266,5 +266,5 @@ curl https://labs.tineye.com/multicolr/rest/color_search/     \
     ]
 }
 ```
-To retrive the images, we just append the filepath to ```https://img.tineye.com/flickr-images/?filepath=labs-flickr-public/images/``` to get the images
+To retrive the images, we just append the filepath to ```https://img.tineye.com/flickr-images/?filepath=labs-flickr-public/images/``` to get the images. <br>
 Ex. https://img.tineye.com/flickr-images/?filepath=labs-flickr-public/images/d2/458735597_d292fab063_m.jpg this gives the the first image in the result array.
