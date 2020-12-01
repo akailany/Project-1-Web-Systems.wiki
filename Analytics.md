@@ -1,1 +1,2 @@
-[com.pdf](https://github.com/akailany/Project-1-Web-Systems/files/5619752/com.pdf)
+Here is the PDF file of Analytics Report for Project 1:
+
